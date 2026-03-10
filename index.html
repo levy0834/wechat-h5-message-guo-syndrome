@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#07c160" />
+  <title>消息郭氏综合征</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app" aria-live="polite">
+    <header class="topbar">
+      <div class="title-wrap">
+        <p class="badge">H5 病毒挑战</p>
+        <h1>消息郭氏综合征</h1>
+      </div>
+      <div class="top-metrics">
+        <div class="chip">
+          <span class="chip-label">回合</span>
+          <span id="roundValue" class="chip-value">1/3</span>
+        </div>
+        <div class="chip">
+          <span class="chip-label">得分</span>
+          <span id="scoreValue" class="chip-value">0</span>
+        </div>
+      </div>
+    </header>
+
+    <section class="status-panel" aria-label="对局状态">
+      <div class="status-row">
+        <span>消息倒计时</span>
+        <span id="countdownText">5.0s</span>
+      </div>
+      <div class="meter meter-timer">
+        <div id="timerFill" class="meter-fill"></div>
+      </div>
+
+      <div class="status-row">
+        <span>郭氏发作区 (3.5s - 4.5s)</span>
+        <span id="zoneText">等待开始</span>
+      </div>
+      <div class="danger-zone">
+        <div class="zone-safe">安全</div>
+        <div class="zone-danger">郭氏区</div>
+        <div class="zone-safe">安全</div>
+      </div>
+
+      <div class="bottom-row">
+        <p id="comboLabel">连击 x0</p>
+        <p id="accLabel">命中率 0%</p>
+        <p id="titleLabel">称号：社畜小白</p>
+      </div>
+    </section>
+
+    <section class="message-log" aria-label="消息记录">
+      <h2>📱 工作群消息</h2>
+      <div id="logList" class="log-list">
+        <div class="log-entry">等待开局...</div>
+      </div>
+    </section>
+
+    <section class="control-panel">
+      <button id="startBtn" class="primary-btn large">开始受难</button>
+      <button id="replyBtn" class="secondary-btn large" disabled>已读/回复</button>
+      <div class="tip-box">
+        <p>💡 在倒计时进入 <strong>红色区域</strong> 时按下按钮<br>太早或太晚都会触发郭氏综合征</p>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>规则：3回合，每回合倒计时5秒，目标在3.5-4.5秒区间内响应<br>越接近4.0秒中心点分数越高，连续命中触发连击加成</p>
+    </footer>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
